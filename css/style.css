@@ -198,7 +198,7 @@ ul li {
     width: 100%;
     top: 20px;
     width: 30px;
-    background: #da8c08;
+    background: #80350e;
     height: 30px;
     line-height: 30px;
 }
@@ -210,7 +210,7 @@ img.mfp-img {
 
 button.mfp-close,
 button.mfp-arrow {
-    background: #da8c08;
+    background: #80350e;
 }
 
 .mfp-bottom-bar {
@@ -449,7 +449,7 @@ section.follow-area.clearfix {
 
 .loader {
     margin-top: -20px;
-    color: #774e07;
+    color: #80350e;
     font-size: 6px;
     position: relative;
     -webkit-transform: translateZ(0);
@@ -542,7 +542,7 @@ section.follow-area.clearfix {
     width: 40px;
     height: 40px;
     bottom: 54px;
-    background-color: #da8c08;
+    background-color: #80350e;
     color: #ffffff;
     text-align: center;
     -webkit-transition-duration: 500ms;
@@ -751,7 +751,7 @@ section.follow-area.clearfix {
     height: 42px;
     line-height: 42px;
     padding: 0 30px;
-    color: #da8c08;
+    color: #80350e;
 }
 
 .classy-nav-container .classy-navbar .classynav ul li.cn-dropdown-item ul li a:focus,
@@ -1171,7 +1171,7 @@ section.follow-area.clearfix {
     transition-duration: 800ms;
     height: 76px;
     width: 76px;
-    background-color: #da8c08;
+    background-color: #80350e;
     display: inline-block;
     text-align: center;
     line-height: 76px;
@@ -1298,7 +1298,7 @@ section.follow-area.clearfix {
     transition-duration: 800ms;
     height: 48px;
     width: 131px;
-    background-color: #da8c08;
+    background-color: #80350e;
     display: inline-block;
     text-align: center;
     line-height: 50px;
@@ -1547,7 +1547,7 @@ section.follow-area.clearfix {
 }
 
 li.breadcrumb-item.active a {
-    color: #da8c08 !important;
+    color: #80350e !important;
 }
 
 /* :: 15.0 Blog CSS */
@@ -1772,7 +1772,7 @@ li.breadcrumb-item.active a {
     width: 52px;
     height: 52px;
     border-radius: 50%;
-    background-color: #da8c08;
+    background-color: #80350e;
     text-align: center;
     line-height: 52px;
     font-size: 30px;
